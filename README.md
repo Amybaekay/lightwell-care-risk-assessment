@@ -111,6 +111,3 @@ The document also outlines how to assess the hosted EPR supplier using a cloud s
 - The single appetite threshold of 9 is a simplification. The Criteria sheet includes a draft category-level appetite table (for example, stricter for clinical safety than for finance) as a basis for recalibrating.
 - Next steps: re-score each risk when its action completes, test controls rather than rely on owner statements, replace simulated KRIs with live data, and reassess annually or after major change.
 
-## Author
-
-Amarachi N. | Cloud Security Engineer building a governance, risk and compliance portfolio.
